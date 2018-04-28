@@ -1,16 +1,17 @@
 ## Goals
 * Provide WPF-style layout primitives including `Grid`, `StackPanel` and `Border`, supporting properties like  `Width`, `Height`, `HorizontalAlignment`, `VerticalAlignment`, `Margin` and more
 
+* Provide additional building blocks 
+
 * Render to HTML, mapping the layout properties to CSS (using grid/flexbox).
 
-* Be a library, not a framework
+* Xamzor should be just a component library, not an entire app framework
 
 * Allow mixing-and-matching Xamzor components and "normal" HTML.
 
 ## Non-Goals
-* I don't want Xamzor markup to be 100% syntax-compatible to XAML. In many ways, Razor syntax is more flexible than XAML.
-* I don't want to replicate WPF features for scenarios that can be solved more elegantly in Razor (e.g. we don't need `{Binding}` or `ICommand`)
-
+* Xamzor markup should not (and probably cannot) be 100% syntax-compatible to XAML. In many ways, Razor syntax is superior to XAML and we should embrace its flexibility instead of enforcing XAML idioms.
+* We don't want to replicate WPF/XAML features for scenarios that can be solved more elegantly in Razor (e.g. we don't need `{Binding}` or `ICommand`)
 
 ## Open Questions
 * Where do we stop abstracting from plain HTML/CSS? For example, should `Border.Background` be of type `string` accepting any valid CSS value, or do we prefer strong typing with types like `SolidColorBrush`, `LinearGradientBrush` etc.?
