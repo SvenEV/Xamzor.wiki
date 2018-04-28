@@ -13,5 +13,5 @@
 
 
 ## Open Questions
-* Where do we stop abstracting from plain HTML/CSS? For example, should `Border.Background` be of type `string` accepting any valid CSS value, or do prefer strong typing with types like `SolidColorBrush`, `LinearGradientBrush` etc.?
+* Where do we stop abstracting from plain HTML/CSS? For example, should `Border.Background` be of type `string` accepting any valid CSS value, or do we prefer strong typing with types like `SolidColorBrush`, `LinearGradientBrush` etc.?
 * Which "XAML concepts" are actually reasonable in Blazor and which are not? For example, would a dependency property system be useful or would it fight against the framework? Can we style Xamzor components using only CSS or do we need an additional higher-level styling system?
