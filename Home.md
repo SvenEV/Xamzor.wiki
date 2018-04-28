@@ -1,1 +1,1 @@
-# Xamzor Wiki
+## Xamzor Wiki
