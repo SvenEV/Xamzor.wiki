@@ -3,11 +3,13 @@
 
 * Provide additional building blocks 
 
-* Render to HTML, mapping the layout properties to CSS (using grid/flexbox).
+* Render to HTML, ~~mapping the layout properties to CSS (using grid/flexbox)~~ (1).
 
 * Xamzor should be just a component library, not an entire app framework
 
 * Allow mixing-and-matching Xamzor components and "normal" HTML.
+
+*(1) CSS grid layout turned out to be too inefficient across all major browsers (I have seen layout passes taking >1 second for relatively simple layouts). That's why I'm currently moving to C#-based layout computations with simple CSS absolute positioning. A separate work-in-progress layout library, [Layman](https://github.com/SvenEV/Layman), has emerged from this.*
 
 ## Non-Goals
 * Xamzor markup should not (and probably cannot) be 100% syntax-compatible to XAML. In many ways, Razor syntax is superior to XAML and we should embrace its flexibility instead of enforcing XAML idioms.
