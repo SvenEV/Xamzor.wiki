@@ -9,7 +9,7 @@
 
 * Allow mixing-and-matching Xamzor components and "normal" HTML.
 
-*(1) CSS grid layout turned out to be too inefficient across all major browsers (I have seen layout passes taking >1 second for relatively simple layouts). That's why I'm currently moving to C#-based layout computations (with simple CSS absolute positioning) where I have full control over caching. A separate work-in-progress layout library, [Layman](https://github.com/SvenEV/Layman), has emerged from this.*
+*(1) CSS grid layout turned out to be too inefficient across all major browsers. I have seen layout passes taking >1 second for relatively simple layouts. That's why I'm currently moving to C#-based layout computations (with simple CSS absolute positioning) where I have full control over caching. A separate work-in-progress layout library, [Layman](https://github.com/SvenEV/Layman), has emerged from this. Progress on Xamzor's migration to Layman is currently being made in [branch "cslayout"](https://github.com/SvenEV/Xamzor/tree/cslayout).*
 
 ## Non-Goals
 * Xamzor markup should not (and probably cannot) be 100% syntax-compatible to XAML. In many ways, Razor syntax is superior to XAML and we should embrace its flexibility instead of enforcing XAML idioms.
